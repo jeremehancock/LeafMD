@@ -139,12 +139,12 @@ The test run SHALL include at least 49 scenarios, covering typing, text and line
 - **THEN** spell checking is still off, and turning it off and on never showed an unsaved-changes dot
 
 ### Requirement: Run before every hand test
-`/ship` SHALL run the full test run after installing a new build and before asking the owner to try it. If any scenario fails, `/ship` SHALL stop and report the failure instead of asking the owner to test. The list `/ship` gives the owner to try SHALL leave out what the passing scenarios already checked.
+`/shipit` SHALL run the full test run after installing a new build and before asking the owner to try it. If any scenario fails, `/shipit` SHALL stop and report the failure instead of asking the owner to test. The list `/shipit` gives the owner to try SHALL leave out what the passing scenarios already checked.
 
-#### Scenario: A failure during /ship
-- **WHEN** `/ship` installs a build and the bold scenario fails
-- **THEN** `/ship` reports the failure and where its picture is, and doesn't ask the owner to try the build
+#### Scenario: A failure during /shipit
+- **WHEN** `/shipit` installs a build and the bold scenario fails
+- **THEN** `/shipit` reports the failure and where its picture is, and doesn't ask the owner to try the build
 
-#### Scenario: A passing run during /ship
+#### Scenario: A passing run during /shipit
 - **WHEN** every scenario passes for a change that added word count
 - **THEN** the owner's list covers trying the word count, and says that saving, lists, tabs and the other tested behaviour were checked automatically

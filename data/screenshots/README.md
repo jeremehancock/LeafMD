@@ -16,7 +16,7 @@ Every one shows `sample.md`, the community garden plan in this folder.
 ## When to take them again
 
 Whenever a release changes something they show: the header bar, the
-formatting bar, a view, or the styles. `/ship` checks for this before each
+formatting bar, a view, or the styles. `/shipit` checks for this before each
 release and asks.
 
 Keep the same four file names. The app store description points at them on

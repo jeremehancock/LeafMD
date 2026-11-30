@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs LeafMD's checks inside the GNOME SDK: the same Rust, GTK and
 # libadwaita the Flatpak is built with. The GitHub build runs this on every
-# push, and /ship runs it before committing, so both see the same results.
+# push, and /shipit runs it before committing, so both see the same results.
 #
 # Checks, in order:
 #   - the version in Cargo.toml matches the newest release in the metainfo file
