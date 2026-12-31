@@ -47,7 +47,7 @@ name: Build
 #                         (its archive), so installed copies see no update
 #
 # Changes reach main only through a pull request from dev, so a release
-# happens when the owner merges one. See .claude/commands/ship.md.
+# happens when the owner merges one. See .claude/commands/shipit.md.
 #
 # Every job runs on ubuntu-latest, on purpose, rather than a fixed Ubuntu
 # version. The app itself is built inside Flathub's own Fedora image (the

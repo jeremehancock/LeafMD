@@ -7,7 +7,7 @@ The version number lives in two places:
     (and later Flathub) show to people
 
 This script fails if those two disagree, so a release can't go out with
-mismatched numbers. It's run by /ship before committing, and by the GitHub
+mismatched numbers. It's run by /shipit before committing, and by the GitHub
 build on every push.
 
 A <release> marked type="development" is work in progress: merging it into

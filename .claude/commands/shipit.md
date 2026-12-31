@@ -1,5 +1,5 @@
 ---
-name: "Ship"
+name: "Shipit"
 description: Carry a LeafMD change from written to released (checks, local test, commit, version, archive, push, PR, resync) without skipping a step
 allowed-tools: Bash(git:*), Bash(gh:*), Bash(openspec:*), Bash(cargo:*), Bash(./build-aux/*), Bash(build-aux/*), Read, Edit, Grep, Glob, AskUserQuestion
 category: Workflow
@@ -12,7 +12,7 @@ change, push `dev`, open a pull request into `main`, and tidy up after the
 owner merges it.
 
 This exists so the steps after `/openspec-apply-change` (or after a small fix) don't have
-to be remembered. Run `/ship` at any point: it works out where things stand and
+to be remembered. Run `/shipit` at any point: it works out where things stand and
 does the next right thing. Run it again later and it picks up where it left off.
 
 **Don't follow these as a fixed sequence.** Find out the current state first,
@@ -54,7 +54,7 @@ those commands.
 - GitHub's build (`Check · Build Flatpak`) runs `build-aux/sdk-check.sh`,
   builds a test `.flatpak` (kept 7 days under the run's Artifacts), and runs
   `build-aux/flathub-lint.sh` (Flathub's checker) on the recipe, the app store
-  description and the finished build. Locally, `/ship` runs the checker on the
+  description and the finished build. Locally, `/shipit` runs the checker on the
   first two only, since checking a finished build means a second full build.
   It only runs when it can give a new answer (a first, quick job, "Decide what
   to build", says why in its log):
@@ -90,7 +90,7 @@ gh release list --limit 1 --json tagName --jq '.[0].tagName'
 | State | Do this |
 | --- | --- |
 | On `main` | Stop. Don't commit here. If there's no `dev` branch, create it from `main` (`git switch -c dev`); otherwise `git switch dev`, carrying any uncommitted work across. Then start again. |
-| An active OpenSpec change has unticked tasks, other than the owner's hand-check | Stop. Tell the owner to run `/openspec-apply-change` first. `/ship` doesn't write features. |
+| An active OpenSpec change has unticked tasks, other than the owner's hand-check | Stop. Tell the owner to run `/openspec-apply-change` first. `/shipit` doesn't write features. |
 | Uncommitted changes | The checks gate, then the docs gate (both below), then commit to `dev`. |
 | Committed on `dev`, the owner hasn't tried this build | The local test (below). Stop until the owner confirms it works. |
 | Owner confirmed, version and notes not yet decided for this work | The version step (below). |
